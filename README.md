@@ -31,6 +31,13 @@ Full-stack business platform for a traffic control service company — public we
 - Automation suggestions panel
 - Troubleshooting assistant
 - OpenAI or Gemini via HTTP — FAQ demo mode when keys are empty
+- Lead pipeline with scoring, follow-ups, and conversion into estimates
+- Estimates with line items, validity dates, and acceptance status tracking
+- Work orders with priority, checklists, scheduling, and crew assignment
+- Vendor directory, purchase orders, and billable/non-billable expenses
+- Employee roster, time entries, and equipment/asset assignments
+- Service contracts/retainers with billing cycle and renewal dates
+- Invoice line items, payment terms, and receivables dashboard widgets
 
 ## Technology
 
